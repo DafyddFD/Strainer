@@ -302,6 +302,18 @@
         .big-ic.sm { width: 60px; height: 60px; margin: 0 0 16px; } .big-ic.sm svg { width: 27px; height: 27px; }
         .principles-grid { margin-top: 44px; }
         .why-now-stats { margin-top: 44px; }
+        .compare-wrap { margin-top: 44px; overflow-x: auto; border: 1px solid var(--border); border-radius: 16px; background: var(--bg-card); }
+        .compare { width: 100%; border-collapse: collapse; min-width: 820px; font-size: 0.88rem; table-layout: fixed; }
+        .compare th, .compare td { padding: 16px 18px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--border); line-height: 1.5; }
+        .compare thead th { font-size: 0.95rem; font-weight: 700; color: var(--text-primary); background: var(--bg-elevated); }
+        .compare tbody th { font-weight: 600; color: var(--text-primary); width: 19%; }
+        .compare td { color: var(--text-secondary); }
+        .compare .us { background: rgba(0,229,160,0.07); color: var(--text-primary); }
+        .compare thead th.us { color: var(--accent); background: rgba(0,229,160,0.12); }
+        .compare tr:last-child th, .compare tr:last-child td { border-bottom: 0; }
+        .compare .why-row th, .compare .why-row td { background: var(--bg-elevated); color: var(--text-primary); font-weight: 500; }
+        .compare .us-tick a { color: #0a0a0b; display: block; }
+        .compare .why-row td.us-tick { color: #0a0a0b; background: var(--accent); font-weight: 700; text-align: center; vertical-align: middle; }
         .evidence .evidence-grid { display: block; }
         .evidence .evidence-text { max-width: 760px; }
         .evidence-visual.charts-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 40px; padding: 0; border: 0; background: transparent; }
@@ -688,17 +700,17 @@
         <div class="container">
             <div class="section-label reveal">The levers we pull</div>
             <h2 class="section-heading reveal">Everything that shapes what AI says about you.</h2>
-            <p class="section-sub reveal">Most tools stop at your own website. We work every surface AI draws on, and put effort where it will move your numbers fastest.</p>
+            <p class="section-sub reveal">Most tools stop at your own website. We drive every surface AI draws on ourselves, and put effort where it will move your numbers fastest.</p>
             <div class="lever-grid">
                 <div class="lever-card reveal">
                     <div class="big-ic"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="7" y1="13" x2="13" y2="13"/><line x1="7" y1="16" x2="11" y2="16"/></svg></div>
-                    <h4>On your site</h4>
-                    <ul><li>Pages AI quotes: comparisons, alternatives and answers to the questions your buyers ask</li><li>White papers and original research for buyers, press and AI to cite</li><li>An agent-ready site that AI crawlers and agents can read, and act on</li><li>Your own channels, from YouTube to LinkedIn</li></ul>
+                    <h4>On your channels</h4>
+                    <ul><li>Pages AI quotes: comparisons, alternatives and answers to the questions your buyers ask</li><li>White papers and original research for buyers, press and AI to cite</li><li>An agent-ready site that AI crawlers and agents can read, and act on</li><li>Your own socials, from YouTube to LinkedIn</li></ul>
                 </div>
                 <div class="lever-card reveal">
                     <div class="big-ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><line x1="3" y1="12" x2="21" y2="12"/><path d="M12 3a14 14 0 0 1 0 18a14 14 0 0 1 0-18z"/></svg></div>
                     <h4>Across the web</h4>
-                    <ul><li>The best-of lists and comparisons AI pulls from</li><li>Press and editorial coverage</li><li>Review sites like G2 and Capterra</li><li>Creators, podcasts and communities</li><li>Case studies and posts from your customers and partners</li></ul>
+                    <ul><li>Getting you onto the best-of lists and comparisons AI pulls from</li><li>Setting up and running your G2 and Capterra profiles</li><li>Press and editorial coverage</li></ul>
                 </div>
                 <div class="lever-card reveal">
                     <div class="big-ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><polygon points="15.5 8.5 13.5 13.5 8.5 15.5 10.5 10.5 15.5 8.5"/></svg></div>
@@ -713,21 +725,20 @@
     <section class="why" id="why">
         <div class="container">
             <div class="section-label reveal">Why Strainer</div>
-            <h2 class="section-heading reveal">Why work with Strainer, not just a dashboard?</h2>
-            <p class="section-sub reveal">Dashboards hand you a to-do list. Page generators spray out content with no context. We deliver the outcome.</p>
-            <div class="why-grid three">
-                <div class="why-card reveal">
-                    <div class="big-ic md"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></div>
-                    <h4>We know your buyers inside out</h4><p>We sit close to you to learn what you sell, who your ICP is and how you are positioned, then combine it with our own proprietary AI demand data. The result is a living model of how your buyers use AI to buy, and exactly which conversations you need to win.</p>
-                </div>
-                <div class="why-card reveal">
-                    <div class="big-ic md"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg></div>
-                    <h4>No dashboard to babysit</h4><p>No tool to log into and no backlog of suggested actions you will never get to. We do the work, answer for the outcome and come to you: proactive weekly updates and a weekly call on results and next moves.</p>
-                </div>
-                <div class="why-card reveal">
-                    <div class="big-ic md"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M15 9.5c-.6-1-1.7-1.5-3-1.5-1.7 0-3 .9-3 2s1.3 1.7 3 2 3 .9 3 2-1.3 2-3 2c-1.3 0-2.4-.5-3-1.5"/><line x1="12" y1="6" x2="12" y2="8"/><line x1="12" y1="16" x2="12" y2="18"/></svg></div>
-                    <h4>AI systems plus human expertise</h4><p>The best results come from strong agent systems and great data, combined with expert judgement. That is what we deliver. Not a dashboard on its own, and not a tool pumping out pages with no context.</p>
-                </div>
+            <h2 class="section-heading reveal">Your options, side by side.</h2>
+            <p class="section-sub reveal">There are four ways to handle AI search. Here is how they compare on what matters.</p>
+            <div class="compare-wrap reveal">
+<table class="compare">
+<thead><tr><th></th><th>Do nothing</th><th>Build it yourself</th><th>A dashboard tool</th><th class="us">Strainer</th></tr></thead>
+<tbody>
+<tr><th scope="row">What you get</th><td>Nothing, while rivals take the answers</td><td>A prototype your team has to maintain</td><td>A dashboard and a to-do list</td><td class="us">The outcome, done for you</td></tr>
+<tr><th scope="row">Understands your ICP and positioning</th><td>No</td><td>Only what you feed it</td><td>Generic category questions</td><td class="us">A deep model of your ICP, plus our own AI demand data</td></tr>
+<tr><th scope="row">Who does the work</th><td>Nobody</td><td>Your team</td><td>Your team</td><td class="us">We do</td></tr>
+<tr><th scope="row">Your team's time each week</th><td>None, and it shows</td><td>Hours, plus upkeep</td><td>Hours reviewing suggestions</td><td class="us">One weekly call</td></tr>
+<tr><th scope="row">Your channels and the wider web</th><td>Neither</td><td>Usually your own site only</td><td>Suggestions only</td><td class="us">Both, run end to end</td></tr>
+<tr><th scope="row">Ties results to pipeline</th><td>No</td><td>Rarely</td><td>Visibility scores</td><td class="us">AI-referred traffic, leads and an ROI model</td></tr>
+<tr class="why-row"><th scope="row">Why Strainer instead</th><td>AI is already shortlisting your rivals. Every month you wait, they bank the answers.</td><td>You get the outcome without building or maintaining anything, on data you can't vibe-code.</td><td>A dashboard tells you what's wrong. We fix it and answer for the result.</td><td class="us us-tick"><a href="https://calendly.com/dafydd-getstrainer/30min" target="_blank">Book a call &rarr;</a></td></tr>
+</tbody></table>
             </div>
         </div>
     </section>
@@ -766,17 +777,17 @@
                 <div class="principle reveal">
                     <div class="big-ic sm"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14.2c3 .2 5.5 2.4 5.5 5.8"/></svg></div>
                     <h4>Embedded with you</h4>
-                    <p>We work as part of your team, in your Slack, close to your customers and your deals.</p>
+                    <p>Close to you, your customers and your strategy. We work as part of your team, right in your Slack.</p>
                 </div>
                 <div class="principle reveal">
                     <div class="big-ic sm"><svg viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div>
-                    <h4>Fast</h4>
-                    <p>We move in days, not quarters, and we are reachable whenever you need us.</p>
+                    <h4>Fast, never sloppy</h4>
+                    <p>We ship quickly and never let the quality bar slip. Every action is substantial: no busywork, no filler.</p>
                 </div>
                 <div class="principle reveal">
                     <div class="big-ic sm"><svg viewBox="0 0 24 24"><line x1="12" y1="3" x2="12" y2="21"/><line x1="5" y1="7" x2="19" y2="7"/><path d="M5 7l-3 6a3 3 0 0 0 6 0z"/><path d="M19 7l-3 6a3 3 0 0 0 6 0z"/><line x1="8" y1="21" x2="16" y2="21"/></svg></div>
                     <h4>Honest advocate</h4>
-                    <p>We make your strongest case to AI. We never lie to it or mislead it.</p>
+                    <p>We make your strongest case to AI, tailored to the engine we are targeting and the buyer persona we are after. We never lie to it or mislead it.</p>
                 </div>
                 <div class="principle reveal">
                     <div class="big-ic sm"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><polyline points="8 12 11 15 16 9"/></svg></div>
