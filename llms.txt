@@ -11,10 +11,17 @@ Average results across Strainer's client engagements, measured with Strainer's o
 - 2x unbranded AI visibility: how often AI names the client when buyers ask about the category without naming a brand
 - Branded AI visibility up from 69% to 99%
 - Positive branded answers up from 18% to 46%
+- 44% of the AI citations clients' sites earn come from pages Strainer wrote
+- Every page Strainer has published for clients is cited in AI answers
+- New pages are cited by AI within three weeks of going live
 
 ## Founder
 
-Dafydd Foster Davies founded Strainer. Before Strainer he closed enterprise deals at Depict, with brands including H&M and Zepto, and founded MeetMore AI.
+Dafydd Foster Davies founded and runs Strainer. He has spent six years in sales and go-to-market: closing enterprise deals at Depict with brands including H&M and Zepto, and founding MeetMore AI. He wrote the GTM Cheat Sheet 2026 and works hands-on with every Strainer client.
+
+## How Strainer works with clients
+
+Strainer is a done-for-you service. No hire and no new tool for the client's team: Strainer gets the client into the AI answers buyers see, fixes what AI says about them, measures it every week and reports what it is worth. Strainer uses its own measurement of AI answers, a playbook that improves with every client, and forecasts the return before spending any client budget.
 
 ## What Strainer Does
 
@@ -30,10 +37,11 @@ The audit covers 40+ signals across three categories:
 
 AI agents are taking over the B2B buying process:
 
-- 66% of B2B decision-makers now use AI to research and evaluate suppliers (Responsive, 2025)
-- 89% of B2B buyers use generative AI at some point in their purchasing journey (Forrester, 2025)
-- 95% of winning vendors were already on the buyer's Day One shortlist before any sales contact (6sense, 2025)
-- ChatGPT-referred visitors convert at 4.4x the rate of organic search (Digiday/Forrester, 2025)
+- 51% of B2B software buyers start their research in an AI chatbot more often than Google (G2, The Answer Economy, 2026)
+- 69% of software buyers picked a different vendor than planned because of an AI chatbot (G2, 2026)
+- 85% of software buyers think more highly of a vendor an AI chatbot cites (G2, 2026)
+- 82% of software buyers got vendor recommendations from an AI chatbot in the last two years (G2 Buyer Behavior Report, 2026)
+- 83% of buyers shortlist three products or fewer (TrustRadius, 2026)
 - Gartner projects $15T in B2B purchases handled by AI agents by 2028
 
 Most B2B websites were built for human visitors. AI agents need machine-readable structured data, transparent pricing, testable APIs, and formats like llms.txt and schema.org — not pitch decks and "book a demo" gates.
