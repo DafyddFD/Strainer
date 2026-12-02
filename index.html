@@ -281,9 +281,24 @@
         .offer-card:hover { border-color: var(--border-hover); background: var(--bg-elevated); }
         .offer-card h4 { font-size: 1rem; font-weight: 600; margin-bottom: 8px; }
         .offer-card p { font-size: 0.88rem; color: var(--text-secondary); line-height: 1.6; }
-        .offer-why-heading { font-size: 1.15rem; font-weight: 600; margin-top: 64px; }
+        .offer-why-heading { font-size: 1.7rem; font-weight: 700; letter-spacing: -0.02em; margin-top: 80px; }
         .offer .revenue-impact { margin-top: 20px; }
         .hero-strong { color: var(--text-primary); font-weight: 600; }
+        .results-second { margin-top: 56px; }
+        .results .results-grid { margin-top: 28px; }
+        .results-note { font-size: 0.78rem; color: var(--text-tertiary); margin-top: 18px; }
+        .why-sub { color: var(--text-secondary); font-size: 0.92rem; margin-top: 6px; }
+        .why-grid.three { grid-template-columns: repeat(3, 1fr); }
+        .why-grid.three .why-card { flex-direction: column; }
+        .principles-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 20px; }
+        .principle { padding: 22px; border-top: 2px solid var(--accent-mid); background: transparent; }
+        .principle .ic { margin-bottom: 14px; }
+        .principle h4 { font-size: 1rem; font-weight: 700; margin-bottom: 6px; }
+        .principle p { font-size: 0.86rem; color: var(--text-secondary); line-height: 1.6; }
+        .bots-chart .dash { stroke-dasharray: 5 5; opacity: 0.8; }
+        .bots-chart .tick { stroke: var(--text-secondary); stroke-width: 1; }
+        @media (max-width: 900px) { .why-grid.three, .principles-grid { grid-template-columns: 1fr 1fr; } }
+        @media (max-width: 600px) { .why-grid.three, .principles-grid { grid-template-columns: 1fr; } }
         .results-group-title { font-family: var(--font-mono); font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--text-secondary); margin: 44px 0 14px; }
         .results-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
         .results-grid .big-stat { font-size: 2rem; }
@@ -548,7 +563,7 @@
         <div class="container">
             <div class="hero-badge">
                 <span class="dot"></span>
-                For B2B SaaS teams losing deals they should be winning
+                For B2B teams losing deals they should be winning
             </div>
             <h1 class="reveal">Your next buyer<br><span class="accent">probably isn't a human.</span></h1>
             <p class="reveal">Your buyers now ask ChatGPT, Copilot and their own AI agents which vendor to pick. The shortlist is set before anyone talks to sales. If AI doesn't recommend you, you lose deals you never knew existed. <strong class="hero-strong">Strainer makes sure AI picks you. Done for you, end to end.</strong></p>
@@ -563,16 +578,15 @@
     <section class="results" id="results">
         <div class="container">
             <div class="section-label reveal">Results</div>
-            <h2 class="section-heading reveal">Proof, not promises.</h2>
-            <div class="results-group-title reveal">The average client</div>
+            <h2 class="section-heading reveal">Our average results across clients.</h2>
             <div class="results-grid">
                 <div class="revenue-card reveal">
                     <div class="big-stat">2x</div>
-                    <div class="stat-desc"><strong>More often named by AI</strong> when buyers ask about your category.</div>
+                    <div class="stat-desc"><strong>More often named by AI</strong> when your ICP asks about the problems you solve.</div>
                 </div>
                 <div class="revenue-card reveal">
                     <div class="big-stat">69%&rarr;99%</div>
-                    <div class="stat-desc"><strong>Branded AI visibility.</strong> AI shows up for you when buyers ask by name.</div>
+                    <div class="stat-desc"><strong>Branded visibility.</strong> AI shows up for you when buyers ask about you by name.</div>
                 </div>
                 <div class="revenue-card reveal">
                     <div class="big-stat">18%&rarr;46%</div>
@@ -583,7 +597,7 @@
                     <div class="stat-desc"><strong>Of the pages we publish</strong> get cited by AI.</div>
                 </div>
             </div>
-            <div class="results-group-title reveal">Our standout results</div>
+            <h2 class="section-heading results-second reveal">And some standout results from individual clients.</h2>
             <div class="results-grid standout">
                 <div class="revenue-card reveal">
                     <div class="big-stat">10x</div>
@@ -599,9 +613,10 @@
                 </div>
                 <div class="revenue-card reveal">
                     <div class="big-stat">&lt;24 hrs</div>
-                    <div class="stat-desc"><strong>From page live</strong> to cited by AI.</div>
+                    <div class="stat-desc"><strong>From page live</strong> to named by AI in an answer.</div>
                 </div>
             </div>
+            <p class="results-note reveal">All uplifts measured after three months unless stated.</p>
         </div>
     </section>
 
@@ -613,7 +628,7 @@
                 <div class="founder-body reveal">
                     <div class="section-label">Who's behind Strainer</div>
                     <h2 class="section-heading">Six years in sales and GTM. Now helping you sell to AI.</h2>
-                    <p>Strainer is run by <strong>Dafydd Foster Davies</strong>, a second-time founder who has spent six years selling, from enterprise account executive to founder. He works hands-on with every Strainer client.</p>
+                    <p>Strainer is run by <strong>Dafydd Foster Davies</strong>, a second-time founder who has spent six years selling, from enterprise account executive to founder. That means your AI presence is run by someone who knows how deals actually close, not just how pages rank. He works hands-on with every client.</p>
                     <div class="founder-facts">
                         <div class="fact"><div class="fact-num">$60M+</div><div class="fact-txt">GMV driven at MeetMore AI, which he co-founded and raised $1M+ for</div></div>
                         <div class="fact"><div class="fact-num">40</div><div class="fact-txt">brokerages signed across the UK and US, including Corcoran and eXp realtors</div></div>
@@ -635,17 +650,17 @@
         <div class="container">
             <div class="section-label reveal">What we do</div>
             <h2 class="section-heading reveal">AI is a key part of every deal. We make sure it picks you.</h2>
-            <p class="section-sub reveal">No hire, no agency to manage, no new tool to learn. We do the work; you get the results.</p>
+            <p class="section-sub reveal">No hire, no agency to manage, no new tool to learn. We do the work; you get the pipeline.</p>
             <div class="proc-grid">
                 <div class="proc-step reveal">
                     <div class="proc-top"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></div><span class="proc-num">01</span></div>
                     <h4>Benchmark</h4>
-                    <p>We show you exactly where AI recommends your rivals instead of you, on the questions your buyers really ask.</p>
+                    <p>We show you exactly where AI recommends your rivals instead of you, in the conversations your buyers are having.</p>
                 </div>
                 <div class="proc-step reveal">
-                    <div class="proc-top"><div class="ic"><svg viewBox="0 0 24 24"><polyline points="3 17 9 11 13 15 21 7"/><polyline points="15 7 21 7 21 13"/></svg></div><span class="proc-num">02</span></div>
-                    <h4>Baseline</h4>
-                    <p>Within a week we map what to track from your markets, buyers and deals, and measure where you stand.</p>
+                    <div class="proc-top"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 22V4"/><path d="M4 4h12l-2 4 2 4H4"/></svg></div><span class="proc-num">02</span></div>
+                    <h4>Start</h4>
+                    <p>We set your starting point and ship the first fixes in week one. No months of set-up.</p>
                 </div>
                 <div class="proc-step reveal">
                     <div class="proc-top"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg></div><span class="proc-num">03</span></div>
@@ -655,27 +670,48 @@
                 <div class="proc-step reveal">
                     <div class="proc-top"><div class="ic"><svg viewBox="0 0 24 24"><line x1="12" y1="20" x2="12" y2="10"/><line x1="18" y1="20" x2="18" y2="4"/><line x1="6" y1="20" x2="6" y2="16"/></svg></div><span class="proc-num">04</span></div>
                     <h4>Grow</h4>
-                    <p>More AI visibility, more AI-referred traffic and more leads, reported to you every week in plain numbers.</p>
+                    <p>We drive more pipeline every month, and our ROI model shows you exactly what every investment is returning.</p>
                 </div>
             </div>
 
             <h3 class="offer-why-heading reveal">Why Strainer</h3>
-            <div class="why-grid">
+            <p class="why-sub reveal">What we have built that no dashboard or DIY prompt can give you.</p>
+            <div class="why-grid three">
                 <div class="why-card reveal">
                     <div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></div>
-                    <div><h4>Built on your business</h4><p>We track what your buyers actually ask, ranked by our own model of real AI demand. Not generic category questions.</p></div>
+                    <div><h4>We model your ICP</h4><p>We model your ICP and pair it with real AI demand data. You get the most accurate picture available of how your buyers use AI to make the decisions you care about.</p></div>
                 </div>
                 <div class="why-card reveal">
                     <div class="ic"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg></div>
-                    <div><h4>Quality guaranteed</h4><p>We own the outcome end to end and guarantee everything we ship. Every page we have published is cited by AI.</p></div>
-                </div>
-                <div class="why-card reveal">
-                    <div class="ic"><svg viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div>
-                    <div><h4>Fast</h4><p>New pages cited by AI within 24 hours of going live. You see movement in days, not quarters.</p></div>
+                    <div><h4>We own it end to end</h4><p>Dashboards tell you what to fix and leave the rest to you. We own your content on your site and beyond it, and we answer for the outcome. So our data has to be right, and our work has to prove itself.</p></div>
                 </div>
                 <div class="why-card reveal">
                     <div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M15 9.5c-.6-1-1.7-1.5-3-1.5-1.7 0-3 .9-3 2s1.3 1.7 3 2 3 .9 3 2-1.3 2-3 2c-1.3 0-2.4-.5-3-1.5"/><line x1="12" y1="6" x2="12" y2="8"/><line x1="12" y1="16" x2="12" y2="18"/></svg></div>
-                    <div><h4>Spend that pays back</h4><p>We forecast the return before a dollar of your budget goes out, and only spend where it clears the bar.</p></div>
+                    <div><h4>A performance channel, not a gamble</h4><p>We forecast the return on every page, placement and ad dollar, and keep sharpening the forecast. AI becomes a predictable performance channel for you.</p></div>
+                </div>
+            </div>
+
+            <h3 class="offer-why-heading reveal" id="principles">How we work</h3>
+            <div class="principles-grid">
+                <div class="principle reveal">
+                    <div class="ic"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14.2c3 .2 5.5 2.4 5.5 5.8"/></svg></div>
+                    <h4>Embedded with you</h4>
+                    <p>We work as part of your team, in your Slack, close to your customers and your deals.</p>
+                </div>
+                <div class="principle reveal">
+                    <div class="ic"><svg viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div>
+                    <h4>Fast</h4>
+                    <p>We move in days, not quarters, and we are reachable whenever you need us.</p>
+                </div>
+                <div class="principle reveal">
+                    <div class="ic"><svg viewBox="0 0 24 24"><line x1="12" y1="3" x2="12" y2="21"/><line x1="5" y1="7" x2="19" y2="7"/><path d="M5 7l-3 6a3 3 0 0 0 6 0z"/><path d="M19 7l-3 6a3 3 0 0 0 6 0z"/><line x1="8" y1="21" x2="16" y2="21"/></svg></div>
+                    <h4>Honest advocate</h4>
+                    <p>We make your strongest case to AI. We never lie to it or mislead it.</p>
+                </div>
+                <div class="principle reveal">
+                    <div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><polyline points="8 12 11 15 16 9"/></svg></div>
+                    <h4>Outcomes, not activity</h4>
+                    <p>We are judged on the results we deliver, end to end.</p>
                 </div>
             </div>
         </div>
@@ -754,15 +790,16 @@
                 </div>
                 <div class="evidence-visual reveal">
                     <div class="chart-title">Share of all web traffic, humans vs bots</div>
-                    <svg class="bots-chart" viewBox="0 0 460 232" role="img" aria-label="Share of web traffic, humans versus bots, 2019 to 2025. Bots pass humans in 2024.">
-                        <line x1="48" x2="440" y1="200.0" y2="200.0" class="g"/><text x="40" y="204.0" text-anchor="end" class="t">30%</text><line x1="48" x2="440" y1="157.5" y2="157.5" class="g"/><text x="40" y="161.5" text-anchor="end" class="t">40%</text><line x1="48" x2="440" y1="115.0" y2="115.0" class="g"/><text x="40" y="119.0" text-anchor="end" class="t">50%</text><line x1="48" x2="440" y1="72.5" y2="72.5" class="g"/><text x="40" y="76.5" text-anchor="end" class="t">60%</text><line x1="48" x2="440" y1="30.0" y2="30.0" class="g"/><text x="40" y="34.0" text-anchor="end" class="t">70%</text><text x="48.0" y="222" text-anchor="middle" class="t">2019</text><text x="113.3" y="222" text-anchor="middle" class="t">2020</text><text x="178.7" y="222" text-anchor="middle" class="t">2021</text><text x="244.0" y="222" text-anchor="middle" class="t">2022</text><text x="309.3" y="222" text-anchor="middle" class="t">2023</text><text x="374.7" y="222" text-anchor="middle" class="t">2024</text><text x="440.0" y="222" text-anchor="middle" class="t">2025</text>
-                        <path d="M48.0,59.8 L113.3,76.8 L178.7,81.0 L244.0,103.9 L309.3,113.3 L374.7,119.2 L440.0,127.8" class="lh"/><path d="M48.0,170.2 L113.3,153.2 L178.7,149.0 L244.0,126.1 L309.3,116.7 L374.7,110.8 L440.0,102.3" class="lb"/>
-                        <circle cx="374.7" cy="110.8" r="5" class="dot"/>
-                        <text x="366.7" y="96.8" text-anchor="end" class="callout">2024: bots pass humans</text>
-                        <text x="442.0" y="92.3" text-anchor="end" class="lab lab-b">Bots 53%</text>
-                        <text x="442.0" y="147.8" text-anchor="end" class="lab lab-h">Humans 47%</text>
+                    <svg class="bots-chart" viewBox="0 0 460 232" role="img" aria-label="Share of web traffic, humans versus bots, 2021 to 2026. Bots pass humans in 2024.">
+                        <line x1="48" x2="440" y1="200.0" y2="200.0" class="g"/><text x="40" y="204.0" text-anchor="end" class="t">35%</text><line x1="48" x2="440" y1="143.3" y2="143.3" class="g"/><text x="40" y="147.3" text-anchor="end" class="t">45%</text><line x1="48" x2="440" y1="86.7" y2="86.7" class="g"/><text x="40" y="90.7" text-anchor="end" class="t">55%</text><line x1="48" x2="440" y1="30.0" y2="30.0" class="g"/><text x="40" y="34.0" text-anchor="end" class="t">65%</text><text x="48.0" y="222" text-anchor="middle" class="t">2021</text><text x="126.4" y="222" text-anchor="middle" class="t">2022</text><text x="204.8" y="222" text-anchor="middle" class="t">2023</text><text x="283.2" y="222" text-anchor="middle" class="t">2024</text><text x="361.6" y="222" text-anchor="middle" class="t">2025</text><text x="440.0" y="222" text-anchor="middle" class="t">2026*</text>
+                        <path d="M48.0,71.4 L126.4,100.3 L204.8,112.7 L283.2,120.7 L361.6,132.0" class="lh"/><path d="M361.6,132.0 L440.0,146.2" class="lh dash"/>
+                        <path d="M48.0,158.6 L126.4,129.7 L204.8,117.3 L283.2,109.3 L361.6,98.0" class="lb"/><path d="M361.6,98.0 L440.0,83.8" class="lb dash"/>
+                        <line x1="227.2" x2="227.2" y1="109.0" y2="89.0" class="tick"/>
+                        <text x="227.2" y="83.0" text-anchor="middle" class="callout">Bots pass humans</text>
+                        <text x="440.0" y="73.8" text-anchor="end" class="lab lab-b">Bots ~56%</text>
+                        <text x="440.0" y="166.2" text-anchor="end" class="lab lab-h">Humans ~44%</text>
                     </svg>
-                    <div class="chart-src">Source: Imperva Bad Bot Reports, 2020 to 2026. Cloudflare put bots at 57.5% of web page requests in June 2026.</div>
+                    <div class="chart-src">Source: Imperva Bad Bot Reports, 2022 to 2026. *2026 projected from the trend; Cloudflare measured bots at 57.5% of web page requests in June 2026.</div>
                 </div>
             </div>
 
