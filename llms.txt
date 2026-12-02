@@ -34,7 +34,9 @@ Strainer is a done-for-you service: no hire, no agency to manage, no new tool to
 2. Fix: write and ship the pages AI cites, correct what it gets wrong, and get into the sources it trusts.
 3. Grow: drive more pipeline every month, with an ROI model showing what every investment returns.
 
-Why Strainer rather than a dashboard: it builds a deep understanding of each client's ICP and positioning, backed by real AI demand data; clients get no dashboard to babysit or backlog of suggested actions, because Strainer does the work and answers for the outcome; and it combines strong AI agent systems and data with human expertise.
+Levers Strainer pulls: on the client's site (pages AI quotes, such as comparisons, alternatives and answers to buyer questions; white papers and original research; an agent-ready site AI crawlers and agents can read and act on; owned channels such as YouTube and LinkedIn), across the web (best-of lists and comparisons, press and editorial, review sites such as G2 and Capterra, creators, podcasts and communities, customer and partner case studies), and search, paid and measurement (search foundations, ads in AI answers as they open up, tracking of AI-referred traffic, leads and pipeline, an ROI model for every investment).
+
+Why Strainer rather than a dashboard: it sits close to each client to understand what they sell, their ICP and positioning, and combines that with its own proprietary AI demand data into a living model of how their buyers use AI to buy; clients get no dashboard to babysit, because Strainer does the work, answers for the outcome and sends proactive weekly updates and a weekly results call; and it combines strong AI agent systems and data with human expertise.
 
 How Strainer works: embedded with the client's team (in their Slack), fast, an honest advocate that never lies to or misleads AI, and focused on the client's key business outcomes with their long-term health in mind.
 

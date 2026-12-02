@@ -289,7 +289,30 @@
         .results-note { font-size: 0.78rem; color: var(--text-tertiary); margin-top: 18px; }
         .why-sub { color: var(--text-secondary); font-size: 0.92rem; margin-top: 6px; }
         .why-grid.three { grid-template-columns: repeat(3, 1fr); }
-        .why-grid.three .why-card { flex-direction: column; }
+        .why-grid.three .why-card { flex-direction: column; align-items: center; text-align: center; padding: 34px 26px 28px; }
+        .levers, .why, .principles { border-top: 1px solid var(--border); }
+        .lever-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 48px; }
+        .lever-card { padding: 34px 28px 28px; border: 1px solid var(--border); border-radius: 16px; background: var(--bg-card); }
+        .lever-card .big-ic { margin: 0 0 20px; }
+        .lever-card h4 { font-size: 1.3rem; font-weight: 700; margin-bottom: 14px; }
+        .lever-card ul { list-style: none; padding: 0; margin: 0; }
+        .lever-card li { position: relative; padding: 9px 0 9px 22px; font-size: 0.9rem; color: var(--text-secondary); line-height: 1.5; border-top: 1px solid var(--border); }
+        .lever-card li::before { content: ""; position: absolute; left: 2px; top: 16px; width: 8px; height: 8px; border-radius: 50%; background: var(--accent); }
+        .big-ic.md { width: 72px; height: 72px; margin: 0 0 18px; } .big-ic.md svg { width: 32px; height: 32px; }
+        .big-ic.sm { width: 60px; height: 60px; margin: 0 0 16px; } .big-ic.sm svg { width: 27px; height: 27px; }
+        .principles-grid { margin-top: 44px; }
+        .why-now-stats { margin-top: 44px; }
+        .evidence .evidence-grid { display: block; }
+        .evidence .evidence-text { max-width: 760px; }
+        .evidence-visual.charts-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 40px; padding: 0; border: 0; background: transparent; }
+        .chart-card { padding: 24px; border: 1px solid var(--border); border-radius: 16px; background: var(--bg-card); }
+        @media (max-width: 900px) { .evidence-visual.charts-row { grid-template-columns: 1fr; } }
+        .founder-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 6px; }
+        .btn-ic { width: 16px; height: 16px; stroke: currentColor; fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; margin-right: 8px; vertical-align: -3px; }
+        .icon-btn { width: 42px; height: 42px; border: 1px solid var(--border); border-radius: 10px; display: inline-flex; align-items: center; justify-content: center; transition: all 0.2s; }
+        .icon-btn:hover { border-color: var(--border-hover); background: var(--bg-elevated); }
+        .icon-btn svg { width: 18px; height: 18px; stroke: var(--text-primary); fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+        @media (max-width: 900px) { .lever-grid { grid-template-columns: 1fr; } }
         .principles-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 20px; }
         .principle { padding: 22px; border-top: 2px solid var(--accent-mid); background: transparent; }
         .principle .ic { margin-bottom: 14px; }
@@ -559,8 +582,9 @@
             <button class="mobile-menu-btn" onclick="document.querySelector('.nav-links').classList.toggle('open')" aria-label="Menu">&#9776;</button>
             <div class="nav-links">
                 <a href="#results">Results</a>
-                <a href="#founder">Founder</a>
                 <a href="#what-we-do">What we do</a>
+                <a href="#founder">Founder</a>
+                <a href="#evidence">Why now</a>
                 <a href="#check" class="btn btn-ghost">Free Agent-Readiness Check</a>
                 <a href="https://calendly.com/dafydd-getstrainer/30min" target="_blank" class="btn btn-primary">Get Free Audit →</a>
             </div>
@@ -629,31 +653,6 @@
         </div>
     </section>
 
-    <!-- FOUNDER -->
-    <section class="founder" id="founder">
-        <div class="container">
-            <div class="founder-grid">
-                <img class="founder-photo reveal" src="/dafydd.jpg" alt="Dafydd Foster Davies, founder of Strainer" width="240" height="240">
-                <div class="founder-body reveal">
-                    <div class="section-label">Who's behind Strainer</div>
-                    <h2 class="section-heading">Six years in sales and GTM. Now helping you sell to AI.</h2>
-                    <p>Strainer is run by <strong>Dafydd Foster Davies</strong>, a second-time founder who has spent six years selling, from enterprise account executive to founder. That means your AI presence is run by someone who knows how deals actually close, not just how pages rank. He works hands-on with every client.</p>
-                    <div class="founder-facts">
-                        <div class="fact"><div class="fact-num">$60M+</div><div class="fact-txt">GMV driven at MeetMore AI, which he co-founded and raised $1M+ for</div></div>
-                        <div class="fact"><div class="fact-num">40</div><div class="fact-txt">brokerages signed across the UK and US, including Corcoran and eXp realtors</div></div>
-                        <div class="fact"><div class="fact-num">$100k+</div><div class="fact-txt">ARR deals closed as Depict's first GTM hire, including H&amp;M and Zepto</div></div>
-                    </div>
-                    <p>He also wrote the <strong>GTM Cheat Sheet 2026</strong>, his field guide to what works in go-to-market right now.</p>
-                    <div class="founder-links">
-                        <a href="https://www.notion.so/409f3c39c7a981a9934efdbdcff39812">Read the GTM Cheat Sheet 2026</a>
-                        <a href="https://x.com/dafyddfd">X</a>
-                        <a href="mailto:dafydd@getstrainer.com">dafydd@getstrainer.com</a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
     <!-- WHAT WE DO -->
     <section class="offer" id="what-we-do">
         <div class="container">
@@ -681,103 +680,108 @@
                 </div>
             </div>
 
-            <h3 class="offer-why-heading reveal">Why work with Strainer, not just a dashboard?</h3>
-            <p class="why-sub reveal">Dashboards hand you a to-do list. Page generators spray out content with no context. We deliver the outcome.</p>
-            <div class="why-grid three">
-                <div class="why-card reveal">
-                    <div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></div>
-                    <div><h4>We know your buyers inside out</h4><p>Winning with AI starts with deeply understanding your ICP and your positioning. We build the sharpest picture available of who your buyers are, how they behave and how they use AI to buy, backed by real AI demand data.</p></div>
-                </div>
-                <div class="why-card reveal">
-                    <div class="ic"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg></div>
-                    <div><h4>No dashboard to babysit</h4><p>You don't get another tool to log into, or a backlog of suggested actions you will never have time to review. We do the work on your site and beyond, and we answer for the outcome.</p></div>
-                </div>
-                <div class="why-card reveal">
-                    <div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M15 9.5c-.6-1-1.7-1.5-3-1.5-1.7 0-3 .9-3 2s1.3 1.7 3 2 3 .9 3 2-1.3 2-3 2c-1.3 0-2.4-.5-3-1.5"/><line x1="12" y1="6" x2="12" y2="8"/><line x1="12" y1="16" x2="12" y2="18"/></svg></div>
-                    <div><h4>AI systems plus human expertise</h4><p>The best results come from strong agent systems and great data, combined with expert judgement. That is what we deliver. Not a dashboard on its own, and not a tool pumping out pages with no context.</p></div>
-                </div>
-            </div>
+        </div>
+    </section>
 
-            <h3 class="offer-why-heading reveal" id="principles">How we work</h3>
-            <div class="principles-grid">
-                <div class="principle reveal">
-                    <div class="ic"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14.2c3 .2 5.5 2.4 5.5 5.8"/></svg></div>
-                    <h4>Embedded with you</h4>
-                    <p>We work as part of your team, in your Slack, close to your customers and your deals.</p>
+    <!-- LEVERS -->
+    <section class="levers" id="levers">
+        <div class="container">
+            <div class="section-label reveal">The levers we pull</div>
+            <h2 class="section-heading reveal">Everything that shapes what AI says about you.</h2>
+            <p class="section-sub reveal">Most tools stop at your own website. We work every surface AI draws on, and put effort where it will move your numbers fastest.</p>
+            <div class="lever-grid">
+                <div class="lever-card reveal">
+                    <div class="big-ic"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="7" y1="13" x2="13" y2="13"/><line x1="7" y1="16" x2="11" y2="16"/></svg></div>
+                    <h4>On your site</h4>
+                    <ul><li>Pages AI quotes: comparisons, alternatives and answers to the questions your buyers ask</li><li>White papers and original research for buyers, press and AI to cite</li><li>An agent-ready site that AI crawlers and agents can read, and act on</li><li>Your own channels, from YouTube to LinkedIn</li></ul>
                 </div>
-                <div class="principle reveal">
-                    <div class="ic"><svg viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div>
-                    <h4>Fast</h4>
-                    <p>We move in days, not quarters, and we are reachable whenever you need us.</p>
+                <div class="lever-card reveal">
+                    <div class="big-ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><line x1="3" y1="12" x2="21" y2="12"/><path d="M12 3a14 14 0 0 1 0 18a14 14 0 0 1 0-18z"/></svg></div>
+                    <h4>Across the web</h4>
+                    <ul><li>The best-of lists and comparisons AI pulls from</li><li>Press and editorial coverage</li><li>Review sites like G2 and Capterra</li><li>Creators, podcasts and communities</li><li>Case studies and posts from your customers and partners</li></ul>
                 </div>
-                <div class="principle reveal">
-                    <div class="ic"><svg viewBox="0 0 24 24"><line x1="12" y1="3" x2="12" y2="21"/><line x1="5" y1="7" x2="19" y2="7"/><path d="M5 7l-3 6a3 3 0 0 0 6 0z"/><path d="M19 7l-3 6a3 3 0 0 0 6 0z"/><line x1="8" y1="21" x2="16" y2="21"/></svg></div>
-                    <h4>Honest advocate</h4>
-                    <p>We make your strongest case to AI. We never lie to it or mislead it.</p>
-                </div>
-                <div class="principle reveal">
-                    <div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><polyline points="8 12 11 15 16 9"/></svg></div>
-                    <h4>Focused on your outcomes</h4>
-                    <p>Laser-focused on your key business outcomes, always with the long-term health of your business in mind. We never spam pages for the sake of it.</p>
+                <div class="lever-card reveal">
+                    <div class="big-ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><polygon points="15.5 8.5 13.5 13.5 8.5 15.5 10.5 10.5 15.5 8.5"/></svg></div>
+                    <h4>Search, paid and measurement</h4>
+                    <ul><li>Search foundations, because AI leans on Google and Bing</li><li>Ads in AI answers, as they open up</li><li>Tracking for AI-referred traffic, leads and pipeline</li><li>An ROI model for every investment</li></ul>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- THE SHIFT -->
-    <section class="shift" id="shift">
+    <!-- WHY STRAINER -->
+    <section class="why" id="why">
         <div class="container">
-            <div class="section-label reveal">The Shift</div>
-            <h2 class="section-heading reveal">Agents are taking over B2B buying — stage by stage.</h2>
-            <p class="section-sub reveal">Discovery, Comparison, Purchase. Each stage of the B2B buying journey is being taken over by AI. Are you ready?</p>
+            <div class="section-label reveal">Why Strainer</div>
+            <h2 class="section-heading reveal">Why work with Strainer, not just a dashboard?</h2>
+            <p class="section-sub reveal">Dashboards hand you a to-do list. Page generators spray out content with no context. We deliver the outcome.</p>
+            <div class="why-grid three">
+                <div class="why-card reveal">
+                    <div class="big-ic md"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></div>
+                    <h4>We know your buyers inside out</h4><p>We sit close to you to learn what you sell, who your ICP is and how you are positioned, then combine it with our own proprietary AI demand data. The result is a living model of how your buyers use AI to buy, and exactly which conversations you need to win.</p>
+                </div>
+                <div class="why-card reveal">
+                    <div class="big-ic md"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg></div>
+                    <h4>No dashboard to babysit</h4><p>No tool to log into and no backlog of suggested actions you will never get to. We do the work, answer for the outcome and come to you: proactive weekly updates and a weekly call on results and next moves.</p>
+                </div>
+                <div class="why-card reveal">
+                    <div class="big-ic md"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M15 9.5c-.6-1-1.7-1.5-3-1.5-1.7 0-3 .9-3 2s1.3 1.7 3 2 3 .9 3 2-1.3 2-3 2c-1.3 0-2.4-.5-3-1.5"/><line x1="12" y1="6" x2="12" y2="8"/><line x1="12" y1="16" x2="12" y2="18"/></svg></div>
+                    <h4>AI systems plus human expertise</h4><p>The best results come from strong agent systems and great data, combined with expert judgement. That is what we deliver. Not a dashboard on its own, and not a tool pumping out pages with no context.</p>
+                </div>
+            </div>
+        </div>
+    </section>
 
-            <div class="horizons">
-                <div class="horizon reveal">
-                    <div class="horizon-left">
-                        <div class="horizon-phase">Now</div>
-                        <div class="horizon-stage">Discovery</div>
+    <!-- FOUNDER -->
+    <section class="founder" id="founder">
+        <div class="container">
+            <div class="founder-grid">
+                <img class="founder-photo reveal" src="/dafydd.jpg" alt="Dafydd Foster Davies, founder of Strainer" width="240" height="240">
+                <div class="founder-body reveal">
+                    <div class="section-label">Who's behind Strainer</div>
+                    <h2 class="section-heading">Six years in sales and GTM. Now helping you sell to AI.</h2>
+                    <p>Strainer is run by <strong>Dafydd Foster Davies</strong>, a second-time founder who has spent six years selling, from enterprise account executive to founder. That means your AI presence is run by someone who knows how deals actually close, not just how pages rank. He works hands-on with every client.</p>
+                    <div class="founder-facts">
+                        <div class="fact"><div class="fact-num">$60M+</div><div class="fact-txt">GMV driven at MeetMore AI, which he co-founded and raised $1M+ for</div></div>
+                        <div class="fact"><div class="fact-num">40</div><div class="fact-txt">brokerages signed across the UK and US, including Corcoran and eXp realtors</div></div>
+                        <div class="fact"><div class="fact-num">$100k+</div><div class="fact-txt">ARR deals closed as Depict's first GTM hire, including H&amp;M and Zepto</div></div>
                     </div>
-                    <div class="horizon-right">
-                        <h3>AI search is the new top of funnel.</h3>
-                        <p>Buyers ask ChatGPT and Perplexity "what's the best tool for X?" instead of Googling. The shortlist forms before a human sales rep is ever contacted. If AI don't mention you, you never had a shot.</p>
-                        <div class="horizon-stat">
-                            <span class="stat-number">51%</span>
-                            <span class="stat-label">of B2B software buyers now start research<br>in an AI chatbot more often than Google</span>
-                        </div>
-                        <div class="stat-source">G2, The Answer Economy, 2026</div>
+                    <p>He also wrote the <strong>GTM Cheat Sheet 2026</strong>, his field guide to what works in go-to-market right now.</p>
+                    <div class="founder-actions">
+                        <a class="btn btn-ghost" href="https://www.notion.so/409f3c39c7a981a9934efdbdcff39812"><svg class="btn-ic" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg>Read the GTM Cheat Sheet 2026</a>
+                        <a class="icon-btn" href="https://x.com/dafyddfd" aria-label="Dafydd on X"><svg viewBox="0 0 24 24"><path d="M4 4l16 16M20 4L4 20"/></svg></a>
+                        <a class="icon-btn" href="mailto:dafydd@getstrainer.com" aria-label="Email Dafydd"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><polyline points="3 7 12 13 21 7"/></svg></a>
                     </div>
                 </div>
+            </div>
+        </div>
+    </section>
 
-                <div class="horizon reveal">
-                    <div class="horizon-left">
-                        <div class="horizon-phase">Emerging</div>
-                        <div class="horizon-stage">Evaluation</div>
-                    </div>
-                    <div class="horizon-right">
-                        <h3>Personal agents are scoring and comparing you — invisibly.</h3>
-                        <p>Founders and ops leads are pointing AI agents at your docs, your pricing page, your competitor's API. These agents compare, score, and shortlist — without ever visiting your website through a browser. This "dark consideration" is invisible to your analytics. If your information isn't machine-readable, agents skip you.</p>
-                        <div class="horizon-stat">
-                            <span class="stat-number">69%</span>
-                            <span class="stat-label">of software buyers picked a different vendor<br>than planned because of an AI chatbot</span>
-                        </div>
-                        <div class="stat-source">G2, The Answer Economy, 2026</div>
-                    </div>
+    <!-- HOW WE WORK -->
+    <section class="principles" id="principles">
+        <div class="container">
+            <div class="section-label reveal">How we work</div>
+            <h2 class="section-heading reveal">What working with us is like.</h2>
+            <div class="principles-grid">
+                <div class="principle reveal">
+                    <div class="big-ic sm"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14.2c3 .2 5.5 2.4 5.5 5.8"/></svg></div>
+                    <h4>Embedded with you</h4>
+                    <p>We work as part of your team, in your Slack, close to your customers and your deals.</p>
                 </div>
-
-                <div class="horizon reveal">
-                    <div class="horizon-left">
-                        <div class="horizon-phase">Coming</div>
-                        <div class="horizon-stage">Purchase</div>
-                    </div>
-                    <div class="horizon-right">
-                        <h3>Autonomous buyer agents will handle the full purchase.</h3>
-                        <p>Coinbase (x402), Visa, Google (A2A), and OpenAI (Agent Commerce Protocol) are building the rails for agents that hold budgets and execute transactions. These agents will demand sandbox environments, testable APIs, and machine-readable contracts — not pitch decks and sales calls.</p>
-                        <div class="horizon-stat">
-                            <span class="stat-number">38%</span>
-                            <span class="stat-label">of B2B buyers already use agentic AI<br>in their purchasing</span>
-                        </div>
-                        <div class="stat-source">Deloitte, 2026</div>
-                    </div>
+                <div class="principle reveal">
+                    <div class="big-ic sm"><svg viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div>
+                    <h4>Fast</h4>
+                    <p>We move in days, not quarters, and we are reachable whenever you need us.</p>
+                </div>
+                <div class="principle reveal">
+                    <div class="big-ic sm"><svg viewBox="0 0 24 24"><line x1="12" y1="3" x2="12" y2="21"/><line x1="5" y1="7" x2="19" y2="7"/><path d="M5 7l-3 6a3 3 0 0 0 6 0z"/><path d="M19 7l-3 6a3 3 0 0 0 6 0z"/><line x1="8" y1="21" x2="16" y2="21"/></svg></div>
+                    <h4>Honest advocate</h4>
+                    <p>We make your strongest case to AI. We never lie to it or mislead it.</p>
+                </div>
+                <div class="principle reveal">
+                    <div class="big-ic sm"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><polyline points="8 12 11 15 16 9"/></svg></div>
+                    <h4>Focused on your outcomes</h4>
+                    <p>Laser-focused on your key business outcomes, always with the long-term health of your business in mind. We never spam pages for the sake of it.</p>
                 </div>
             </div>
         </div>
@@ -786,7 +790,7 @@
     <!-- EVIDENCE -->
     <section class="evidence" id="evidence">
         <div class="container">
-            <div class="section-label reveal">The Evidence</div>
+            <div class="section-label reveal">Why now</div>
             <h2 class="section-heading reveal">This is already hurting your pipeline. You just can't see it.</h2>
 
             <div class="evidence-grid">
@@ -795,7 +799,8 @@
                     <p>But the real problem is the traffic you <em>don't</em> see. A founder asks ChatGPT "what's the best API monitoring tool?" — it reads your docs, your competitor's docs, and returns an answer. <strong>No visit. No click. No form fill.</strong> A completely dark consideration journey.</p>
                     <p>And here's the revenue impact: TrustRadius found that <strong>83% of buyers shortlist three products or fewer</strong>, and the list is often set before anyone talks to sales. If AI is shaping that shortlist — and it increasingly is — then every deal where you're invisible to AI is a deal you've already lost.</p>
                 </div>
-                <div class="evidence-visual reveal">
+                <div class="evidence-visual charts-row reveal">
+                    <div class="chart-card">
                     <div class="chart-title">Share of all web traffic, humans vs bots</div>
                     <svg class="bots-chart" viewBox="0 0 460 232" role="img" aria-label="Share of web traffic, humans versus bots, 2021 to 2026. Bots pass humans in 2024.">
                         <line x1="48" x2="440" y1="200.0" y2="200.0" class="g"/><text x="40" y="204.0" text-anchor="end" class="t">35%</text><line x1="48" x2="440" y1="143.3" y2="143.3" class="g"/><text x="40" y="147.3" text-anchor="end" class="t">45%</text><line x1="48" x2="440" y1="86.7" y2="86.7" class="g"/><text x="40" y="90.7" text-anchor="end" class="t">55%</text><line x1="48" x2="440" y1="30.0" y2="30.0" class="g"/><text x="40" y="34.0" text-anchor="end" class="t">65%</text><text x="48.0" y="222" text-anchor="middle" class="t">2021</text><text x="126.4" y="222" text-anchor="middle" class="t">2022</text><text x="204.8" y="222" text-anchor="middle" class="t">2023</text><text x="283.2" y="222" text-anchor="middle" class="t">2024</text><text x="361.6" y="222" text-anchor="middle" class="t">2025</text><text x="440.0" y="222" text-anchor="middle" class="t">2026*</text>
@@ -807,28 +812,35 @@
                         <text x="440.0" y="166.2" text-anchor="end" class="lab lab-h">Humans ~44%</text>
                     </svg>
                     <div class="chart-src">Source: Imperva Bad Bot Reports, 2022 to 2026. *2026 projected from the trend; Cloudflare measured bots at 57.5% of web page requests in June 2026.</div>
-                    <div class="chart-title chart-2">AI-referred share of site visits, up nearly 13x in two years</div>
+                    </div>
+                    <div class="chart-card">
+                    <div class="chart-title">AI-referred share of site visits, up nearly 13x in two years</div>
                     <svg class="bots-chart" viewBox="0 0 460 214" role="img" aria-label="AI-referred share of US retail site visits, Q4 2024 to October 2026, up from 0.43% to 5.46%."><line x1="40" x2="440" y1="190.0" y2="190.0" class="g"/><text x="34" y="194.0" text-anchor="end" class="t">0%</text><line x1="40" x2="440" y1="136.7" y2="136.7" class="g"/><text x="34" y="140.7" text-anchor="end" class="t">2%</text><line x1="40" x2="440" y1="83.3" y2="83.3" class="g"/><text x="34" y="87.3" text-anchor="end" class="t">4%</text><line x1="40" x2="440" y1="30.0" y2="30.0" class="g"/><text x="34" y="34.0" text-anchor="end" class="t">6%</text><rect x="48.4" y="178.5" width="27.6" height="11.5" rx="3" class="bar"/><text x="62.2" y="206" text-anchor="middle" class="t">Q4 24</text><text x="62.2" y="171.5" text-anchor="middle" class="bv">0.43%</text><rect x="92.9" y="171.1" width="27.6" height="18.9" rx="3" class="bar"/><text x="106.7" y="206" text-anchor="middle" class="t">Q1 25</text><rect x="137.3" y="161.2" width="27.6" height="28.8" rx="3" class="bar"/><text x="151.1" y="206" text-anchor="middle" class="t">Q2 25</text><rect x="181.8" y="148.1" width="27.6" height="41.9" rx="3" class="bar"/><text x="195.6" y="206" text-anchor="middle" class="t">Q3 25</text><rect x="226.2" y="129.7" width="27.6" height="60.3" rx="3" class="bar"/><text x="240.0" y="206" text-anchor="middle" class="t">Q4 25</text><rect x="270.7" y="113.2" width="27.6" height="76.8" rx="3" class="bar"/><text x="284.4" y="206" text-anchor="middle" class="t">Q1 26</text><rect x="315.1" y="88.9" width="27.6" height="101.1" rx="3" class="bar"/><text x="328.9" y="206" text-anchor="middle" class="t">Q2 26</text><rect x="359.6" y="63.9" width="27.6" height="126.1" rx="3" class="bar"/><text x="373.3" y="206" text-anchor="middle" class="t">Q3 26</text><rect x="404.0" y="44.4" width="27.6" height="145.6" rx="3" class="bar hi"/><text x="417.8" y="206" text-anchor="middle" class="t">Oct 26</text><text x="417.8" y="37.4" text-anchor="middle" class="bv">5.46%</text></svg>
                     <div class="chart-src">Source: First Page Sage, AI-referred share of US retail site visits, November 2026.</div>
+                    </div>
                 </div>
             </div>
 
-            <!-- Revenue Impact Cards -->
-            <div class="revenue-impact">
+            <div class="results-grid why-now-stats">
                 <div class="revenue-card reveal">
-                    <div class="big-stat">82%</div>
-                    <div class="stat-desc">of software buyers got <strong>vendor recommendations from an AI chatbot</strong> in the last two years, and half say AI mattered most when narrowing and comparing options.</div>
-                    <div class="stat-src">G2 Buyer Behavior Report, 2026</div>
-                </div>
-                <div class="revenue-card reveal">
-                    <div class="big-stat">85%</div>
-                    <div class="stat-desc">of software buyers <strong>think more highly of a vendor</strong> that an AI chatbot cites in its answer.</div>
+                    <div class="big-stat">51%</div>
+                    <div class="stat-desc">of B2B software buyers now start their research in an AI chatbot more often than Google.</div>
                     <div class="stat-src">G2, The Answer Economy, 2026</div>
                 </div>
                 <div class="revenue-card reveal">
-                    <div class="big-stat">94%</div>
-                    <div class="stat-desc">of business buyers <strong>use AI during their buying process</strong>.</div>
-                    <div class="stat-src">Forrester, State of Business Buying, 2026</div>
+                    <div class="big-stat">69%</div>
+                    <div class="stat-desc">of software buyers picked a different vendor than planned because of an AI chatbot.</div>
+                    <div class="stat-src">G2, The Answer Economy, 2026</div>
+                </div>
+                <div class="revenue-card reveal">
+                    <div class="big-stat">85%</div>
+                    <div class="stat-desc">of software buyers think more highly of a vendor that AI cites in its answer.</div>
+                    <div class="stat-src">G2, The Answer Economy, 2026</div>
+                </div>
+                <div class="revenue-card reveal">
+                    <div class="big-stat">38%</div>
+                    <div class="stat-desc">of B2B buyers already use agentic AI in their purchasing.</div>
+                    <div class="stat-src">Deloitte, 2026</div>
                 </div>
             </div>
         </div>
