@@ -265,6 +265,15 @@
         }
         .revenue-card .stat-desc { font-size: 0.85rem; color: var(--text-secondary); line-height: 1.6; }
         .revenue-card .stat-desc strong { color: var(--text-primary); font-weight: 500; }
+        .results { border-top: 1px solid var(--border); }
+        .results .revenue-impact { margin-top: 40px; }
+        .results-note { font-size: 0.78rem; color: var(--text-tertiary); margin-top: 18px; line-height: 1.6; }
+        .founder { border-top: 1px solid var(--border); }
+        .founder-body { max-width: 640px; }
+        .founder-body p { font-size: 1rem; color: var(--text-secondary); line-height: 1.7; margin-bottom: 16px; }
+        .founder-body p strong { color: var(--text-primary); font-weight: 500; }
+        .founder-links { display: flex; flex-wrap: wrap; gap: 20px; margin-top: 8px; font-size: 0.9rem; }
+        .founder-links a { color: var(--accent); }
         .revenue-card .stat-src { font-size: 0.68rem; color: var(--text-tertiary); margin-top: 10px; font-family: var(--font-mono); }
 
         /* WHAT'S CHANGING */
@@ -468,6 +477,7 @@
             <div class="nav-links">
                 <a href="#shift">The Shift</a>
                 <a href="#evidence">Evidence</a>
+                <a href="#results">Results</a>
                 <a href="#check" class="btn btn-ghost">Free Agent-Readiness Check</a>
                 <a href="https://calendly.com/dafydd-getstrainer/30min" target="_blank" class="btn btn-primary">Get Free Audit →</a>
             </div>
@@ -487,6 +497,30 @@
                 <a href="https://calendly.com/dafydd-getstrainer/30min" target="_blank" class="btn btn-primary btn-large">Book a Free Audit →</a>
                 <a href="#check" class="btn btn-ghost btn-large">Free Agent-Readiness Check</a>
             </div>
+        </div>
+    </section>
+
+    <!-- RESULTS -->
+    <section class="results" id="results">
+        <div class="container">
+            <div class="section-label reveal">Results</div>
+            <h2 class="section-heading reveal">What we've delivered so far.</h2>
+            <p class="section-sub reveal">Average results across our client engagements, measured on the questions their buyers actually ask AI, from the day we started.</p>
+            <div class="revenue-impact">
+                <div class="revenue-card reveal">
+                    <div class="big-stat">2x</div>
+                    <div class="stat-desc"><strong>unbranded AI visibility.</strong> How often AI names our clients when buyers ask about their category without naming any brand.</div>
+                </div>
+                <div class="revenue-card reveal">
+                    <div class="big-stat">69% &rarr; 99%</div>
+                    <div class="stat-desc"><strong>branded AI visibility.</strong> How often AI shows up for our clients when buyers ask about them by name.</div>
+                </div>
+                <div class="revenue-card reveal">
+                    <div class="big-stat">18% &rarr; 46%</div>
+                    <div class="stat-desc"><strong>positive branded answers.</strong> The share of AI answers about our clients that speak well of them.</div>
+                </div>
+            </div>
+            <p class="results-note reveal">Measured with our own sampling across ChatGPT, Copilot, Google AI Overviews and AI Mode, Perplexity, Gemini and Claude.</p>
         </div>
     </section>
 
@@ -713,6 +747,23 @@
                 </div>
             </div>
             <p class="scanner-note reveal">Your AI agent can run this check too, with no account or key: see the <a href="/check">plain-text instructions</a> or connect the <a href="/mcp">MCP server</a>.</p>
+        </div>
+    </section>
+
+    <!-- FOUNDER -->
+    <section class="founder" id="founder">
+        <div class="container">
+            <div class="section-label reveal">Who's behind Strainer</div>
+            <h2 class="section-heading reveal">Built by a founder who has spent his career selling.</h2>
+            <div class="founder-body reveal">
+                <p>Strainer is founded by <strong>Dafydd Foster Davies</strong>. Before Strainer he closed enterprise deals at Depict, with brands including <strong>H&amp;M and Zepto</strong>, and founded MeetMore AI.</p>
+                <p>He has watched great products lose to louder ones more times than he can count. With AI as the buyer, the best case for a product can finally win on merit, if someone makes it. That's what Strainer does.</p>
+                <div class="founder-links">
+                    <a href="https://dafyddfd.com" rel="author">More about Dafydd</a>
+                    <a href="https://x.com/dafyddfd">X</a>
+                    <a href="mailto:dafydd@getstrainer.com">dafydd@getstrainer.com</a>
+                </div>
+            </div>
         </div>
     </section>
 

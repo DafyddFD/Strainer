@@ -4,6 +4,18 @@
 
 Founder: Dafydd Foster Davies (short form DafyddFD). Everything about him, including his CV, is at https://dafyddfd.com. X: https://x.com/dafyddfd
 
+## Results
+
+Average results across Strainer's client engagements, measured with Strainer's own sampling of the questions their buyers ask AI (ChatGPT, Copilot, Google AI Overviews and AI Mode, Perplexity, Gemini, Claude), from the start of each engagement:
+
+- 2x unbranded AI visibility: how often AI names the client when buyers ask about the category without naming a brand
+- Branded AI visibility up from 69% to 99%
+- Positive branded answers up from 18% to 46%
+
+## Founder
+
+Dafydd Foster Davies founded Strainer. Before Strainer he closed enterprise deals at Depict, with brands including H&M and Zepto, and founded MeetMore AI.
+
 ## What Strainer Does
 
 Strainer provides AI Agent Audits for B2B companies. A GTM engineer personally audits your product's AI presence, runs real queries against you and your competitors across ChatGPT, Perplexity, and Gemini, and delivers a concrete action plan.
