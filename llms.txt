@@ -6,18 +6,19 @@ Founder: Dafydd Foster Davies (short form DafyddFD). X: https://x.com/dafyddfd
 
 ## Results
 
-Average results across Strainer's client engagements, measured with Strainer's own sampling of the questions their buyers ask AI (ChatGPT, Copilot, Google AI Overviews and AI Mode, Perplexity, Gemini, Claude), from the start of each engagement:
+Results across Strainer's client engagements so far, measured from the start of each engagement:
 
+- AI-referred traffic up 10x during the engagement (client analytics)
+- AI-sourced inbound enquiries up nearly 4x (a month against the three months before)
+- First AI-sourced qualified meeting: a brand spending up to $300k a month on ads
+- Copilot citations up 6x in a month (Microsoft Bing Webmaster Tools)
 - 2x unbranded AI visibility: how often AI names the client when buyers ask about the category without naming a brand
-- Branded AI visibility up from 69% to 99%
-- Positive branded answers up from 18% to 46%
-- 79% more AI citations for clients' sites, from pages Strainer wrote
-- Every page Strainer has published for clients is cited in AI answers
-- New pages have been cited by AI within a day of going live
+- New pages cited by AI within 24 hours of going live; every page Strainer has published is cited in AI answers
+- Branded AI visibility up from 69% to 99%; positive branded answers up from 18% to 46%
 
 ## Founder
 
-Dafydd Foster Davies founded and runs Strainer. He is a second-time founder with six years across sales and go-to-market roles, including as an account executive. He closed enterprise deals at Depict with brands including H&M and Zepto, then co-founded MeetMore AI and signed its first customers. He wrote the GTM Cheat Sheet 2026 and works hands-on with every Strainer client.
+Dafydd Foster Davies founded and runs Strainer. He is a second-time founder with six years across sales and go-to-market roles, including as an account executive. He closed enterprise deals at Depict with brands including H&M and Zepto, then co-founded MeetMore AI, raised $1M and signed its first customers. He wrote the GTM Cheat Sheet 2026 and works hands-on with every Strainer client.
 
 ## How Strainer works with clients
 
