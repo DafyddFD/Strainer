@@ -1,6 +1,6 @@
 # Strainer
 
-> Strainer helps B2B companies become discoverable, evaluable, and purchasable by AI agents. As AI increasingly handles vendor research, evaluation, and procurement, most B2B companies are invisible to these agents. Strainer fixes that.
+> Strainer helps B2B software companies get discovered, recommended and selected by AI buyers. It identifies where competitors are beating them, makes the changes needed to win, and measures the results.
 
 Founder: Dafydd Foster Davies (short form DafyddFD). X: https://x.com/dafyddfd
 
