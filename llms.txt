@@ -30,14 +30,13 @@ Dafydd Foster Davies founded and runs Strainer. He is a second-time founder with
 
 Strainer is a done-for-you service: no hire, no agency to manage, no new tool to learn.
 
-1. Benchmark: where AI recommends rivals instead of the client, in the conversations its buyers are having.
-2. Start: set the starting point and ship the first fixes in week one.
-3. Fix: write and ship the pages AI cites, correct what it gets wrong, and get into the sources it trusts.
-4. Grow: more pipeline every month, with an ROI model showing what every investment returns.
+1. Baseline: in week one, map where AI recommends rivals instead of the client, in the conversations its buyers are having, and set the starting point.
+2. Fix: write and ship the pages AI cites, correct what it gets wrong, and get into the sources it trusts.
+3. Grow: drive more pipeline every month, with an ROI model showing what every investment returns.
 
-Why Strainer: it models each client's ICP and pairs it with real AI demand data; it owns content on the client's site and beyond and answers for the outcome end to end; and it forecasts the return on every page, placement and ad dollar, turning AI into a predictable performance channel.
+Why Strainer rather than a dashboard: it builds a deep understanding of each client's ICP and positioning, backed by real AI demand data; clients get no dashboard to babysit or backlog of suggested actions, because Strainer does the work and answers for the outcome; and it combines strong AI agent systems and data with human expertise.
 
-How Strainer works: embedded with the client's team (in their Slack), fast, an honest advocate that never lies to or misleads AI, and judged on outcomes rather than activity.
+How Strainer works: embedded with the client's team (in their Slack), fast, an honest advocate that never lies to or misleads AI, and focused on the client's key business outcomes with their long-term health in mind.
 
 ## What Strainer Does
 

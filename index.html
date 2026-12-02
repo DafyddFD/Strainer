@@ -295,6 +295,9 @@
         .principle .ic { margin-bottom: 14px; }
         .principle h4 { font-size: 1rem; font-weight: 700; margin-bottom: 6px; }
         .principle p { font-size: 0.86rem; color: var(--text-secondary); line-height: 1.6; }
+        .bots-chart .bar { fill: var(--accent-mid); } .bots-chart .bar.hi { fill: var(--accent); }
+        .bots-chart .bv { fill: var(--text-primary); font-size: 10px; font-weight: 600; font-family: var(--font-mono); }
+        .chart-2 { margin-top: 28px; padding-top: 22px; border-top: 1px solid var(--border); }
         .bots-chart .dash { stroke-dasharray: 5 5; opacity: 0.8; }
         .bots-chart .tick { stroke: var(--text-secondary); stroke-width: 1; }
         @media (max-width: 900px) { .why-grid.three, .principles-grid { grid-template-columns: 1fr 1fr; } }
@@ -310,8 +313,14 @@
         .fact-txt { font-size: 0.78rem; color: var(--text-secondary); line-height: 1.5; margin-top: 4px; }
         .ic { width: 40px; height: 40px; border-radius: 10px; background: var(--accent-dim); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
         .ic svg { width: 21px; height: 21px; stroke: var(--accent); fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
-        .proc-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 44px; counter-reset: s; }
-        .proc-step { position: relative; padding: 24px; border: 1px solid var(--border); border-radius: 12px; background: var(--bg-card); }
+        .proc-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 48px; }
+        .proc-step { position: relative; padding: 36px 28px 30px; border: 1px solid var(--border); border-radius: 16px; background: var(--bg-card); text-align: center; }
+        .big-ic { width: 84px; height: 84px; margin: 0 auto 18px; border-radius: 50%; display: flex; align-items: center; justify-content: center;
+            background: radial-gradient(circle at 30% 25%, rgba(0,229,160,0.28), rgba(0,229,160,0.06) 70%); border: 1px solid var(--accent-mid);
+            box-shadow: 0 0 40px rgba(0,229,160,0.12), inset 0 0 20px rgba(0,229,160,0.08); }
+        .big-ic svg { width: 38px; height: 38px; stroke: var(--accent); fill: none; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+        .proc-step .proc-num { display: block; margin-bottom: 6px; }
+        .proc-step h4 { font-size: 1.35rem; }
         .proc-top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 18px; }
         .proc-num { font-family: var(--font-mono); font-size: 0.8rem; color: var(--text-tertiary); }
         .proc-step h4 { font-size: 1.1rem; font-weight: 700; margin-bottom: 8px; }
@@ -332,7 +341,7 @@
         .bots-chart .lab-b { fill: var(--yellow); } .bots-chart .lab-h { fill: var(--accent); }
         .chart-src { color: var(--text-tertiary); font-size: 0.68rem; margin-top: 10px; line-height: 1.6; }
         @media (max-width: 900px) {
-            .results-grid, .proc-grid { grid-template-columns: 1fr 1fr; }
+            .results-grid { grid-template-columns: 1fr 1fr; } .proc-grid { grid-template-columns: 1fr; }
         }
         @media (max-width: 600px) {
             .results-grid, .proc-grid, .why-grid, .founder-facts { grid-template-columns: 1fr; }
@@ -566,7 +575,7 @@
                 For B2B teams losing deals they should be winning
             </div>
             <h1 class="reveal">Your next buyer<br><span class="accent">probably isn't a human.</span></h1>
-            <p class="reveal">Your buyers now ask ChatGPT, Copilot and their own AI agents which vendor to pick. The shortlist is set before anyone talks to sales. If AI doesn't recommend you, you lose deals you never knew existed. <strong class="hero-strong">Strainer makes sure AI picks you. Done for you, end to end.</strong></p>
+            <p class="reveal">Your buyers now ask ChatGPT, Copilot and their own AI agents which vendor to pick. If AI doesn't recommend you, you lose deals you never knew existed. <strong class="hero-strong">Strainer makes sure AI picks you. Done for you, end to end.</strong></p>
             <div class="hero-ctas reveal">
                 <a href="https://calendly.com/dafydd-getstrainer/30min" target="_blank" class="btn btn-primary btn-large">Book a Free Audit →</a>
                 <a href="#check" class="btn btn-ghost btn-large">Free Agent-Readiness Check</a>
@@ -653,41 +662,39 @@
             <p class="section-sub reveal">No hire, no agency to manage, no new tool to learn. We do the work; you get the pipeline.</p>
             <div class="proc-grid">
                 <div class="proc-step reveal">
-                    <div class="proc-top"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></div><span class="proc-num">01</span></div>
-                    <h4>Benchmark</h4>
-                    <p>We show you exactly where AI recommends your rivals instead of you, in the conversations your buyers are having.</p>
+                    <div class="big-ic"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></div>
+                    <div class="proc-num">01</div>
+                    <h4>Baseline</h4>
+                    <p>In week one we map where AI recommends your rivals instead of you, in the conversations your buyers are having, and set your starting point.</p>
                 </div>
                 <div class="proc-step reveal">
-                    <div class="proc-top"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 22V4"/><path d="M4 4h12l-2 4 2 4H4"/></svg></div><span class="proc-num">02</span></div>
-                    <h4>Start</h4>
-                    <p>We set your starting point and ship the first fixes in week one. No months of set-up.</p>
-                </div>
-                <div class="proc-step reveal">
-                    <div class="proc-top"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg></div><span class="proc-num">03</span></div>
+                    <div class="big-ic"><svg viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg></div>
+                    <div class="proc-num">02</div>
                     <h4>Fix</h4>
                     <p>We write and ship the pages AI cites, correct what it gets wrong, and get you into the sources it trusts.</p>
                 </div>
                 <div class="proc-step reveal">
-                    <div class="proc-top"><div class="ic"><svg viewBox="0 0 24 24"><line x1="12" y1="20" x2="12" y2="10"/><line x1="18" y1="20" x2="18" y2="4"/><line x1="6" y1="20" x2="6" y2="16"/></svg></div><span class="proc-num">04</span></div>
+                    <div class="big-ic"><svg viewBox="0 0 24 24"><line x1="12" y1="20" x2="12" y2="10"/><line x1="18" y1="20" x2="18" y2="4"/><line x1="6" y1="20" x2="6" y2="16"/></svg></div>
+                    <div class="proc-num">03</div>
                     <h4>Grow</h4>
                     <p>We drive more pipeline every month, and our ROI model shows you exactly what every investment is returning.</p>
                 </div>
             </div>
 
-            <h3 class="offer-why-heading reveal">Why Strainer</h3>
-            <p class="why-sub reveal">What we have built that no dashboard or DIY prompt can give you.</p>
+            <h3 class="offer-why-heading reveal">Why work with Strainer, not just a dashboard?</h3>
+            <p class="why-sub reveal">Dashboards hand you a to-do list. Page generators spray out content with no context. We deliver the outcome.</p>
             <div class="why-grid three">
                 <div class="why-card reveal">
                     <div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></div>
-                    <div><h4>We model your ICP</h4><p>We model your ICP and pair it with real AI demand data. You get the most accurate picture available of how your buyers use AI to make the decisions you care about.</p></div>
+                    <div><h4>We know your buyers inside out</h4><p>Winning with AI starts with deeply understanding your ICP and your positioning. We build the sharpest picture available of who your buyers are, how they behave and how they use AI to buy, backed by real AI demand data.</p></div>
                 </div>
                 <div class="why-card reveal">
                     <div class="ic"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg></div>
-                    <div><h4>We own it end to end</h4><p>Dashboards tell you what to fix and leave the rest to you. We own your content on your site and beyond it, and we answer for the outcome. So our data has to be right, and our work has to prove itself.</p></div>
+                    <div><h4>No dashboard to babysit</h4><p>You don't get another tool to log into, or a backlog of suggested actions you will never have time to review. We do the work on your site and beyond, and we answer for the outcome.</p></div>
                 </div>
                 <div class="why-card reveal">
                     <div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M15 9.5c-.6-1-1.7-1.5-3-1.5-1.7 0-3 .9-3 2s1.3 1.7 3 2 3 .9 3 2-1.3 2-3 2c-1.3 0-2.4-.5-3-1.5"/><line x1="12" y1="6" x2="12" y2="8"/><line x1="12" y1="16" x2="12" y2="18"/></svg></div>
-                    <div><h4>A performance channel, not a gamble</h4><p>We forecast the return on every page, placement and ad dollar, and keep sharpening the forecast. AI becomes a predictable performance channel for you.</p></div>
+                    <div><h4>AI systems plus human expertise</h4><p>The best results come from strong agent systems and great data, combined with expert judgement. That is what we deliver. Not a dashboard on its own, and not a tool pumping out pages with no context.</p></div>
                 </div>
             </div>
 
@@ -710,8 +717,8 @@
                 </div>
                 <div class="principle reveal">
                     <div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><polyline points="8 12 11 15 16 9"/></svg></div>
-                    <h4>Outcomes, not activity</h4>
-                    <p>We are judged on the results we deliver, end to end.</p>
+                    <h4>Focused on your outcomes</h4>
+                    <p>Laser-focused on your key business outcomes, always with the long-term health of your business in mind. We never spam pages for the sake of it.</p>
                 </div>
             </div>
         </div>
@@ -800,6 +807,9 @@
                         <text x="440.0" y="166.2" text-anchor="end" class="lab lab-h">Humans ~44%</text>
                     </svg>
                     <div class="chart-src">Source: Imperva Bad Bot Reports, 2022 to 2026. *2026 projected from the trend; Cloudflare measured bots at 57.5% of web page requests in June 2026.</div>
+                    <div class="chart-title chart-2">AI-referred share of site visits, up nearly 13x in two years</div>
+                    <svg class="bots-chart" viewBox="0 0 460 214" role="img" aria-label="AI-referred share of US retail site visits, Q4 2024 to October 2026, up from 0.43% to 5.46%."><line x1="40" x2="440" y1="190.0" y2="190.0" class="g"/><text x="34" y="194.0" text-anchor="end" class="t">0%</text><line x1="40" x2="440" y1="136.7" y2="136.7" class="g"/><text x="34" y="140.7" text-anchor="end" class="t">2%</text><line x1="40" x2="440" y1="83.3" y2="83.3" class="g"/><text x="34" y="87.3" text-anchor="end" class="t">4%</text><line x1="40" x2="440" y1="30.0" y2="30.0" class="g"/><text x="34" y="34.0" text-anchor="end" class="t">6%</text><rect x="48.4" y="178.5" width="27.6" height="11.5" rx="3" class="bar"/><text x="62.2" y="206" text-anchor="middle" class="t">Q4 24</text><text x="62.2" y="171.5" text-anchor="middle" class="bv">0.43%</text><rect x="92.9" y="171.1" width="27.6" height="18.9" rx="3" class="bar"/><text x="106.7" y="206" text-anchor="middle" class="t">Q1 25</text><rect x="137.3" y="161.2" width="27.6" height="28.8" rx="3" class="bar"/><text x="151.1" y="206" text-anchor="middle" class="t">Q2 25</text><rect x="181.8" y="148.1" width="27.6" height="41.9" rx="3" class="bar"/><text x="195.6" y="206" text-anchor="middle" class="t">Q3 25</text><rect x="226.2" y="129.7" width="27.6" height="60.3" rx="3" class="bar"/><text x="240.0" y="206" text-anchor="middle" class="t">Q4 25</text><rect x="270.7" y="113.2" width="27.6" height="76.8" rx="3" class="bar"/><text x="284.4" y="206" text-anchor="middle" class="t">Q1 26</text><rect x="315.1" y="88.9" width="27.6" height="101.1" rx="3" class="bar"/><text x="328.9" y="206" text-anchor="middle" class="t">Q2 26</text><rect x="359.6" y="63.9" width="27.6" height="126.1" rx="3" class="bar"/><text x="373.3" y="206" text-anchor="middle" class="t">Q3 26</text><rect x="404.0" y="44.4" width="27.6" height="145.6" rx="3" class="bar hi"/><text x="417.8" y="206" text-anchor="middle" class="t">Oct 26</text><text x="417.8" y="37.4" text-anchor="middle" class="bv">5.46%</text></svg>
+                    <div class="chart-src">Source: First Page Sage, AI-referred share of US retail site visits, November 2026.</div>
                 </div>
             </div>
 
