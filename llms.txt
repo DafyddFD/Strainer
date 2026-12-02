@@ -1,6 +1,6 @@
 # Strainer
 
-> Strainer helps B2B companies become discoverable, evaluable, and purchasable by AI agents. As AI increasingly handles vendor research, evaluation, and procurement, most B2B companies are invisible to these agents. Strainer fixes that.
+> Strainer helps B2B software companies get discovered, recommended and selected by AI buyers. It identifies where competitors are beating them, makes the changes needed to win, and measures the results.
 
 Founder: Dafydd Foster Davies (short form DafyddFD). X: https://x.com/dafyddfd
 
@@ -38,6 +38,8 @@ Levers Strainer pulls: on the client's channels (pages AI quotes, such as compar
 
 Options compared: doing nothing (AI search is already a top 3 buyer channel), doing it yourself with AI (capable, but needs your team's hours and upkeep, without Strainer's proprietary demand data, ROI models and cross-client learnings), an AI search tool (monitoring and suggested actions your team must act on), or Strainer (measurable revenue uplift from AI, done for you, tracked in a comprehensive ROI model that gets more accurate over time). Why Strainer rather than a dashboard: it sits close to each client to understand what they sell, their ICP and positioning, and combines that with its own proprietary AI demand data into a living model of how their buyers use AI to buy; clients get no dashboard to babysit, because Strainer does the work, answers for the outcome and sends proactive weekly updates and a weekly results call; and it combines strong AI agent systems and data with human expertise.
 
+Why the demand data matters: most AI search tools track the questions a company thinks its buyers ask; Strainer tracks the ones they actually ask, using its own demand model of how often each buyer question is put to AI and how close it sits to a buying decision, so effort goes where the deals are and visibility gains turn into traffic and leads.
+
 How Strainer works: embedded with the client, its customers and its strategy (in their Slack); fast without letting quality slip; an honest advocate that tailors the case to each AI engine and buyer persona and never lies to or misleads AI; and focused on the client's key business outcomes with their long-term health in mind.
 
 ## What Strainer Does
@@ -52,18 +54,12 @@ The audit covers 40+ signals across three categories:
 
 ## The Problem Strainer Solves
 
-AI agents are taking over the B2B buying process:
+B2B buyers now build their shortlist with AI before they talk to sales:
 
 - 51% of B2B software buyers start their research in an AI chatbot more often than Google (G2, The Answer Economy, 2026)
 - 69% of software buyers picked a different vendor than planned because of an AI chatbot (G2, 2026)
 - 85% of software buyers think more highly of a vendor an AI chatbot cites (G2, 2026)
-- 82% of software buyers got vendor recommendations from an AI chatbot in the last two years (G2 Buyer Behavior Report, 2026)
-- 83% of buyers shortlist three products or fewer (TrustRadius, 2026)
-- 38% of B2B buyers already use agentic AI in their purchasing (Deloitte, 2026)
-- 94% of business buyers use AI during their buying process (Forrester, 2026)
-- Bots made up 57.5% of web page requests in June 2026, passing humans for the first time (Cloudflare Radar)
-
-Most B2B websites were built for human visitors. AI agents need machine-readable structured data, transparent pricing, testable APIs, and formats like llms.txt and schema.org — not pitch decks and "book a demo" gates.
+- 83% of buyers shortlist 3 products or fewer (TrustRadius, 2026)
 
 ## Key Recommendations Strainer Makes
 
