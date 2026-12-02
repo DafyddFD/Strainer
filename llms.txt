@@ -2,7 +2,43 @@
 
 > Strainer helps B2B companies become discoverable, evaluable, and purchasable by AI agents. As AI increasingly handles vendor research, evaluation, and procurement, most B2B companies are invisible to these agents. Strainer fixes that.
 
-Founder: Dafydd Foster Davies (short form DafyddFD). Everything about him, including his CV, is at https://dafyddfd.com. X: https://x.com/dafyddfd
+Founder: Dafydd Foster Davies (short form DafyddFD). X: https://x.com/dafyddfd
+
+## Results
+
+The average Strainer client:
+
+- 2x more often named by AI when their ICP asks about the problems they solve
+- Branded AI visibility from 69% to 99%
+- Positive AI answers from 18% to 46%
+- 100% of the pages Strainer publishes get cited by AI
+
+Standout results:
+
+- 10x AI-referred traffic
+- 4x AI-sourced inbound leads
+- 6x Copilot citations in a single month (Microsoft Bing Webmaster Tools)
+- New pages named by AI in an answer within 24 hours of going live
+
+All uplifts measured after 3 months unless stated.
+
+## Founder
+
+Dafydd Foster Davies founded and runs Strainer. He is a second-time founder with 6 years in sales and go-to-market, from enterprise account executive to founder, and works hands-on with every Strainer client. He co-founded MeetMore AI, raised over $1M, signed 40 brokerages across the UK and US (including realtors from Corcoran and eXp) and drove over $60M GMV. Before that he was Depict's first go-to-market hire, closing clients worth over $100k ARR each, including H&M and Zepto. He wrote the GTM Cheat Sheet 2026.
+
+## How Strainer works with clients
+
+Strainer is a done-for-you service: no hire, no agency to manage, no new tool to learn.
+
+1. Baseline: in week one, map where AI recommends rivals instead of the client, in the conversations its buyers are having, and set the starting point.
+2. Fix: write and ship the pages AI cites, correct what it gets wrong, and get into the sources it trusts.
+3. Grow: drive more pipeline every month, with an ROI model showing what every investment returns.
+
+Levers Strainer pulls: on the client's channels (pages AI quotes, such as comparisons, alternatives and answers to buyer questions; white papers and original research; an agent-ready site AI crawlers and agents can read and act on; the client's own socials, from YouTube to LinkedIn), across the web (getting onto the best-of lists and comparisons AI pulls from, setting up and running G2 and Capterra profiles, press and editorial coverage), and search, paid and measurement (search foundations, ads in AI answers, tracking of AI-referred traffic, leads and pipeline, an ROI model for every investment).
+
+Options compared: doing nothing (AI search is already a top 3 buyer channel), doing it yourself with AI (capable, but needs your team's hours and upkeep, without Strainer's proprietary demand data, ROI models and cross-client learnings), an AI search tool (monitoring and suggested actions your team must act on), or Strainer (measurable revenue uplift from AI, done for you, tracked in a comprehensive ROI model that gets more accurate over time). Why Strainer rather than a dashboard: it sits close to each client to understand what they sell, their ICP and positioning, and combines that with its own proprietary AI demand data into a living model of how their buyers use AI to buy; clients get no dashboard to babysit, because Strainer does the work, answers for the outcome and sends proactive weekly updates and a weekly results call; and it combines strong AI agent systems and data with human expertise.
+
+How Strainer works: embedded with the client, its customers and its strategy (in their Slack); fast without letting quality slip; an honest advocate that tailors the case to each AI engine and buyer persona and never lies to or misleads AI; and focused on the client's key business outcomes with their long-term health in mind.
 
 ## What Strainer Does
 
@@ -18,11 +54,14 @@ The audit covers 40+ signals across three categories:
 
 AI agents are taking over the B2B buying process:
 
-- 66% of B2B decision-makers now use AI to research and evaluate suppliers (Responsive, 2025)
-- 89% of B2B buyers use generative AI at some point in their purchasing journey (Forrester, 2025)
-- 95% of winning vendors were already on the buyer's Day One shortlist before any sales contact (6sense, 2025)
-- ChatGPT-referred visitors convert at 4.4x the rate of organic search (Digiday/Forrester, 2025)
-- Gartner projects $15T in B2B purchases handled by AI agents by 2028
+- 51% of B2B software buyers start their research in an AI chatbot more often than Google (G2, The Answer Economy, 2026)
+- 69% of software buyers picked a different vendor than planned because of an AI chatbot (G2, 2026)
+- 85% of software buyers think more highly of a vendor an AI chatbot cites (G2, 2026)
+- 82% of software buyers got vendor recommendations from an AI chatbot in the last two years (G2 Buyer Behavior Report, 2026)
+- 83% of buyers shortlist three products or fewer (TrustRadius, 2026)
+- 38% of B2B buyers already use agentic AI in their purchasing (Deloitte, 2026)
+- 94% of business buyers use AI during their buying process (Forrester, 2026)
+- Bots made up 57.5% of web page requests in June 2026, passing humans for the first time (Cloudflare Radar)
 
 Most B2B websites were built for human visitors. AI agents need machine-readable structured data, transparent pricing, testable APIs, and formats like llms.txt and schema.org — not pitch decks and "book a demo" gates.
 
@@ -39,6 +78,7 @@ Most B2B websites were built for human visitors. AI agents need machine-readable
 
 Strainer offers a free check of how ready any public website is for AI agents and AI crawlers. No account, no key, no human involved. It answers in a few seconds.
 
+- For people: [/agent-readiness](/agent-readiness)
 - Instructions: [/check](/check)
 - Plain-text report: `/check/<domain>`, for example [/check/example.com](/check/example.com)
 - JSON report: `/api/check?url=<domain>`
@@ -57,5 +97,5 @@ It checks six things: an llms.txt file, AI crawler access in robots.txt, whether
 ## Contact
 
 - Website: [https://getstrainer.com](https://getstrainer.com)
-- Email: hello@getstrainer.com
-- Book a free audit: [https://calendly.com/dafydd-getstrainer/30min](https://calendly.com/dafydd-getstrainer/30min)
+- Email: dafydd@getstrainer.com
+- Book a 30-minute call with Dafydd: [https://calendly.com/dafydd-getstrainer/30min](https://calendly.com/dafydd-getstrainer/30min)
