@@ -36,7 +36,7 @@ Strainer is a done-for-you service: no hire, no agency to manage, no new tool to
 
 Levers Strainer pulls: on the client's channels (pages AI quotes, such as comparisons, alternatives and answers to buyer questions; white papers and original research; an agent-ready site AI crawlers and agents can read and act on; the client's own socials, from YouTube to LinkedIn), across the web (getting onto the best-of lists and comparisons AI pulls from, setting up and running G2 and Capterra profiles, press and editorial coverage), and search, paid and measurement (search foundations, ads in AI answers as they open up, tracking of AI-referred traffic, leads and pipeline, an ROI model for every investment).
 
-Options compared: doing nothing (rivals take the AI answers), building it yourself (a prototype your team must maintain), a dashboard tool (a to-do list your team must act on), or Strainer (the outcome, done for you, tied to pipeline). Why Strainer rather than a dashboard: it sits close to each client to understand what they sell, their ICP and positioning, and combines that with its own proprietary AI demand data into a living model of how their buyers use AI to buy; clients get no dashboard to babysit, because Strainer does the work, answers for the outcome and sends proactive weekly updates and a weekly results call; and it combines strong AI agent systems and data with human expertise.
+Options compared: doing nothing (AI search is already a top-three buyer channel), doing it yourself with AI (capable, but needs your team's hours and upkeep, without Strainer's proprietary demand data, ROI models and cross-client learnings), an AI search tool (monitoring and suggested actions your team must act on), or Strainer (the outcome, done for you, tied to pipeline). Why Strainer rather than a dashboard: it sits close to each client to understand what they sell, their ICP and positioning, and combines that with its own proprietary AI demand data into a living model of how their buyers use AI to buy; clients get no dashboard to babysit, because Strainer does the work, answers for the outcome and sends proactive weekly updates and a weekly results call; and it combines strong AI agent systems and data with human expertise.
 
 How Strainer works: embedded with the client, its customers and its strategy (in their Slack); fast without letting quality slip; an honest advocate that tailors the case to each AI engine and buyer persona and never lies to or misleads AI; and focused on the client's key business outcomes with their long-term health in mind.
 
@@ -78,6 +78,7 @@ Most B2B websites were built for human visitors. AI agents need machine-readable
 
 Strainer offers a free check of how ready any public website is for AI agents and AI crawlers. No account, no key, no human involved. It answers in a few seconds.
 
+- For people: [/agent-readiness](/agent-readiness)
 - Instructions: [/check](/check)
 - Plain-text report: `/check/<domain>`, for example [/check/example.com](/check/example.com)
 - JSON report: `/api/check?url=<domain>`
@@ -97,4 +98,4 @@ It checks six things: an llms.txt file, AI crawler access in robots.txt, whether
 
 - Website: [https://getstrainer.com](https://getstrainer.com)
 - Email: dafydd@getstrainer.com
-- Book a free audit: [https://calendly.com/dafydd-getstrainer/30min](https://calendly.com/dafydd-getstrainer/30min)
+- Book a free benchmark (30 minutes with Dafydd): [https://calendly.com/dafydd-getstrainer/30min](https://calendly.com/dafydd-getstrainer/30min)
