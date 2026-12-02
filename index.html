@@ -309,6 +309,11 @@
         .bench-item .big-ic { margin: 0 0 14px; }
         .bench-item p { font-size: 0.95rem; color: var(--text-secondary); line-height: 1.5; max-width: 240px; }
         @media (max-width: 700px) { .bench-grid { grid-template-columns: 1fr; } }
+        .demand-callout { display: flex; gap: 24px; align-items: center; margin-top: 36px; padding: 28px 32px; border: 1px solid var(--accent-mid); border-radius: 16px; background: linear-gradient(180deg, var(--accent-glow), var(--bg-card)); }
+        .demand-callout .big-ic { margin: 0; flex-shrink: 0; }
+        .demand-callout h3 { font-size: 1.25rem; font-weight: 700; margin-bottom: 8px; }
+        .demand-callout p { font-size: 0.95rem; color: var(--text-secondary); line-height: 1.65; max-width: 820px; }
+        @media (max-width: 700px) { .demand-callout { flex-direction: column; align-items: flex-start; } }
         .compare-wrap { margin-top: 44px; overflow-x: auto; border: 1px solid var(--border); border-radius: 16px; background: var(--bg-card); }
         .compare { width: 100%; border-collapse: collapse; min-width: 820px; font-size: 0.88rem; table-layout: fixed; }
         .compare th, .compare td { padding: 16px 18px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--border); line-height: 1.5; }
@@ -753,6 +758,13 @@
 </tbody></table>
             </div>
             <div class="compare-legend reveal"><span class="g">Strong</span><span class="m">Average</span><span class="b">Weak</span></div>
+            <div class="demand-callout reveal">
+                <div class="big-ic md"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></div>
+                <div>
+                    <h3>Why our demand data matters</h3>
+                    <p>Most AI search tools track the questions you think your buyers ask. We track the ones they actually ask. Our own demand model estimates how often each buyer question is really put to AI, and how close it sits to a buying decision. So the work goes where the deals are, not on vanity prompts. That is why our visibility gains turn into traffic and leads.</p>
+                </div>
+            </div>
         </div>
     </section>
 

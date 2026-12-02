@@ -38,6 +38,8 @@ Levers Strainer pulls: on the client's channels (pages AI quotes, such as compar
 
 Options compared: doing nothing (AI search is already a top 3 buyer channel), doing it yourself with AI (capable, but needs your team's hours and upkeep, without Strainer's proprietary demand data, ROI models and cross-client learnings), an AI search tool (monitoring and suggested actions your team must act on), or Strainer (measurable revenue uplift from AI, done for you, tracked in a comprehensive ROI model that gets more accurate over time). Why Strainer rather than a dashboard: it sits close to each client to understand what they sell, their ICP and positioning, and combines that with its own proprietary AI demand data into a living model of how their buyers use AI to buy; clients get no dashboard to babysit, because Strainer does the work, answers for the outcome and sends proactive weekly updates and a weekly results call; and it combines strong AI agent systems and data with human expertise.
 
+Why the demand data matters: most AI search tools track the questions a company thinks its buyers ask; Strainer tracks the ones they actually ask, using its own demand model of how often each buyer question is put to AI and how close it sits to a buying decision, so effort goes where the deals are and visibility gains turn into traffic and leads.
+
 How Strainer works: embedded with the client, its customers and its strategy (in their Slack); fast without letting quality slip; an honest advocate that tailors the case to each AI engine and buyer persona and never lies to or misleads AI; and focused on the client's key business outcomes with their long-term health in mind.
 
 ## What Strainer Does
