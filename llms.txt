@@ -8,7 +8,7 @@ Founder: Dafydd Foster Davies (short form DafyddFD). X: https://x.com/dafyddfd
 
 The average Strainer client:
 
-- 2x more often named by AI when their ICP asks about the problems they solve
+- 3x more often named by AI when their ICP asks about the problems they solve
 - Branded AI visibility from 69% to 99%
 - Positive AI answers from 18% to 46%
 - 100% of the pages Strainer publishes get cited by AI
